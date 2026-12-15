@@ -1,190 +1,166 @@
 
-<!-- ================= HEADER ================= -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080510,50:30105B,100:8B5CF6&height=210&section=header&text=JASMEET%20KAUR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=ASPIRING%20DATA%20ANALYST&descSize=18&descAlignY=60&animation=twinkling" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,30:3B0764,70:7E22CE,100:C084FC&height=230&section=header&text=JASMEET%20KAUR&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=ASPIRING%20DATA%20ANALYST&descSize=19&descColor=E9D5FF&descAlignY=59&animation=twinkling"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Computer+Science+Engineering+Graduate;Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Excel;Learning+Today%2C+Growing+Every+Day" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=2500&pause=1000&color=C084FC&center=true&vCenter=true&width=600&lines=Welcome+to+my+Digital+Space;Data+Analytics+Enthusiast;Python+%7C+SQL+%7C+Excel;Learning+and+Building+Every+Day"/>
 
 <br/>
 
 <a href="https://www.linkedin.com/in/jasmeet-kaur-006284345/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-9333EA?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
 
 <a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Profile-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
 </div>
 
----
+<!-- PURPLE WAVE DIVIDER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:581C87,100:9333EA&height=90&section=header"/>
 
-<!-- ================= ABOUT ME ================= -->
+## 💜 ABOUT ME
 
-## 💜 About Me
+Hello! I'm **Jasmeet Kaur**, a Computer Science Engineering graduate with an interest in Data Analytics and technology.
 
-Hello! I'm **Jasmeet Kaur**, a Computer Science Engineering graduate passionate about Data Analytics and technology.
-
-I enjoy exploring data, finding patterns and learning how data can help solve real-world problems.
+I enjoy exploring data, understanding patterns and developing practical technical skills.
 
 - 🎓 B.Tech in Computer Science Engineering
-- 📊 Interested in Data Analytics and Data Visualization
-- 🐍 Learning Python for data analysis
-- 🗄️ Practicing SQL and database management
+- 📊 Interested in Data Analytics
+- 🐍 Learning Python
+- 🗄️ Practicing SQL and MySQL
 - 📈 Working with Microsoft Excel
-- 🌱 Always curious to learn new technologies
+- 🌱 Focused on continuous learning and practical projects
 
----
+<!-- PURPLE WAVE DIVIDER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,50:581C87,100:090014&height=75&section=header"/>
 
-<!-- ================= SKILLS ================= -->
+## ⚡ MY TECH STACK
 
-## ⚡ My Technical Toolkit
+<div align="center">
 
-### 💻 Programming & Database
+### Programming & Database
 
-<p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-8B5CF6?style=for-the-badge"/>
-</p>
+<img src="https://skillicons.dev/icons?i=python,mysql" height="65"/>
 
-### 📊 Data & Productivity
+### Data & Productivity
 
-<p>
 <img src="https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Data_Analysis-9333EA?style=for-the-badge"/>
-</p>
 
-### 🔧 Tools I Use
+### Development Tools
 
-<p>
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-<img src="https://img.shields.io/badge/MySQL_Workbench-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
-</p>
+<img src="https://skillicons.dev/icons?i=github,vscode,git" height="55"/>
 
----
+</div>
 
-<!-- ================= PROJECTS ================= -->
+<!-- PURPLE WAVE DIVIDER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:581C87,100:A855F7&height=85&section=header"/>
 
-## 🚀 Featured Project
+## 🚀 FEATURED PROJECT
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/FEATURED%20PROJECT-01-9333EA?style=for-the-badge"/>
+
+### 📊 Website Data Analysis
+
+**Python | Microsoft Excel**
+
+</div>
+
+A practical project focused on exploring and analyzing website-related data.
+
+**What I worked on:**
+
+- Data cleaning and organization
+- Working with Python and Excel
+- Exploring website-related information
+- Understanding patterns in data
 
 <div align="center">
 
 <a href="YOUR_PROJECT_LINK">
-<img src="https://img.shields.io/badge/PROJECT-01-9333EA?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/VIEW%20PROJECT-Explore%20on%20GitHub-C084FC?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-
-<h3>📊 Website Data Analysis</h3>
 
 </div>
 
-**Technologies:** Python | Microsoft Excel
+<!-- PURPLE WAVE DIVIDER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:A855F7,50:581C87,100:090014&height=85&section=header"/>
 
-**Project Overview:**
-
-- Worked with website-related data.
-- Practiced data cleaning and data organization.
-- Used Python and Excel for data analysis.
-- Explored information to understand meaningful patterns.
-
-🔗 **[View Project on GitHub](YOUR_PROJECT_LINK)**
-
----
-
-<!-- ================= LEARNING ================= -->
-
-## 🌱 Currently Exploring
+## 🌱 CURRENTLY LEARNING
 
 <table>
 <tr>
-<td width="50%">
+<td align="center" width="50%">
 
-**🗄️ SQL**
+### 🗄️ SQL
 
-- Subqueries
-- Joins
-- Aggregate Functions
-- Window Functions
+Joins • Subqueries
+
+Window Functions
+
+Database Management
 
 </td>
-<td width="50%">
+<td align="center" width="50%">
 
-**🐍 Python**
+### 🐍 Python
 
-- Python Fundamentals
-- Data Structures
-- Pandas Basics
-- Data Manipulation
+Python Fundamentals
+
+Data Structures
+
+Pandas Basics
 
 </td>
 </tr>
 <tr>
-<td width="50%">
+<td align="center" width="50%">
 
-**📊 Excel**
+### 📊 Excel
 
-- Lookup Functions
-- Pivot Tables
-- IF / IFERROR
-- Data Cleaning
+Lookup Functions
+
+Pivot Tables
+
+Data Cleaning
 
 </td>
-<td width="50%">
+<td align="center" width="50%">
 
-**💡 My Focus**
+### 💡 Personal Growth
 
-- Analytical Thinking
-- Problem Solving
-- Practical Projects
-- Continuous Learning
+Problem Solving
+
+Analytical Thinking
+
+Practical Projects
 
 </td>
 </tr>
 </table>
 
----
-
-<!-- ================= MY PHILOSOPHY ================= -->
+<!-- PURPLE WAVE DIVIDER -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:090014,50:581C87,100:9333EA&height=85&section=header"/>
 
 <div align="center">
 
-## ✨ My Learning Philosophy
+## ✨ MY PHILOSOPHY
 
-*"Every expert was once a beginner."*
+### "Learn Something New. Build Something Meaningful."
 
-I believe in learning by doing, building practical projects
-and improving one step at a time.
+Curiosity is my starting point, learning is my journey,
+and growth is my goal.
 
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&pause=1200&color=C084FC&center=true&vCenter=true&width=500&lines=Think+Creatively.;Analyze+Meaningfully.;Keep+Learning.;Keep+Growing." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&pause=1000&color=C084FC&center=true&vCenter=true&width=500&lines=Think+Creatively;Analyze+with+Curiosity;Build+with+Passion;Grow+Every+Day"/>
 
 </div>
 
----
-
-<!-- ================= CONNECT ================= -->
-
-## 🤝 Let's Connect
-
+<!-- FOOTER WAVE -->
 <div align="center">
 
-I'm always interested in learning, collaborating and connecting with people in the world of technology and data.
-
-<a href="https://www.linkedin.com/in/jasmeet-kaur-006284345/">
-<img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-8B5CF6?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-
-<a href="https://github.com/YOUR_USERNAME">
-<img src="https://img.shields.io/badge/GitHub-Follow_Me-6D28D9?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-### 💜 Learn • Build • Analyze • Grow
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,50:30105B,100:080510&height=120&section=footer" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:9333EA,40:581C87,100:090014&height=150&section=footer&animation=twinkling"/>
 
 </div>
